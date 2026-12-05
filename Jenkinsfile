@@ -23,7 +23,7 @@ pipeline {
         }
     }
 }
-```[cite: 24, 27, 29, 30]
+
 
 <Steps>
   <Step subtitle="GitHub • 1 دقيقة" title="إنشاء ملف Jenkinsfile داخل المستودع">
